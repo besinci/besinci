@@ -6,7 +6,7 @@ These days I'm also building AI-powered tools and small apps end to end, from id
 
 #### Things I've shipped
 
-- **[Daksil](https://daksil.app)**: a desktop app that anonymizes personal data in Turkish legal documents (KVKK), fully on-device. Windows and macOS, currently in early access. Tauri, Python, Cloudflare Workers.
+- **[Daksil](https://daksil.app)**: a desktop app that anonymizes personal data in Turkish legal documents (KVKK), fully on-device. Windows and macOS, currently in early access.
 - **[Kalk](https://github.com/besinci/kalk)**: a tiny tray app that reminds you to do 10 squats every 45 minutes. Tauri, Rust, Svelte. On the [Microsoft Store](https://apps.microsoft.com/detail/9NVMFFFQHT6S) and the [Mac App Store](https://apps.apple.com/app/id6833371148).
 - **Amiral Battı**: a two-player sea battle game you play over a link, or against the computer. TypeScript, WebSockets, Cloudflare Workers, Expo / React Native. [Play on the web](https://amiralbatti.daksil.app) · [App Store](https://apps.apple.com/us/app/sea-battle-with-friends/id6839240386)
 - **Voice-to-knowledge bot**: a Telegram bot that transcribes my voice notes with Whisper, tags them with a local Qwen model and files them into my Obsidian notes. I use it daily.
